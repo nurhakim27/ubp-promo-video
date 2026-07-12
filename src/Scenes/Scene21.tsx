@@ -1,5 +1,5 @@
 import { AbsoluteFill, Img, staticFile, useCurrentFrame, spring, useVideoConfig } from 'remotion';
-import { Phone, Mail, MapPin, Quote } from 'lucide-react';
+import { Phone, Mail, MapPin, Quote, Instagram, Youtube } from 'lucide-react';
 
 export const Scene21: React.FC = () => {
 	const frame = useCurrentFrame();
@@ -81,15 +81,15 @@ export const Scene21: React.FC = () => {
 				marginTop: 60,
 				zIndex: 10
 			}}>
-				{/* Contact Box (Phone & Email) */}
+				{/* Contact Box (Phone, Email, Socials) */}
 				<div style={{ 
 					flex: 1,
 					display: 'flex', 
 					flexDirection: 'column', 
 					justifyContent: 'center',
-					gap: 25,
+					gap: 20,
 					backgroundColor: 'var(--white)',
-					padding: '40px 50px',
+					padding: '35px 40px',
 					borderRadius: 30,
 					boxShadow: '0 30px 60px rgba(0,0,0,0.06)',
 					border: '1px solid rgba(0,0,0,0.05)',
@@ -97,17 +97,29 @@ export const Scene21: React.FC = () => {
 					opacity: card1,
 					willChange: 'transform, opacity'
 				}}>
-					<div style={{ display: 'flex', alignItems: 'center', gap: 25 }}>
-						<div style={{ backgroundColor: 'rgba(255, 107, 0, 0.1)', padding: 15, borderRadius: 20 }}>
-							<Phone size={40} color="var(--orange)" strokeWidth={2} /> 
+					<div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
+						<div style={{ backgroundColor: 'rgba(255, 107, 0, 0.1)', padding: 12, borderRadius: 15 }}>
+							<Phone size={32} color="var(--orange)" strokeWidth={2} /> 
 						</div>
-						<b style={{ fontSize: 32, color: 'var(--text-dark)', fontWeight: 700 }}>0812-9271-5494</b>
+						<b style={{ fontSize: 26, color: 'var(--text-dark)', fontWeight: 700 }}>0812-9271-5494</b>
 					</div>
-					<div style={{ display: 'flex', alignItems: 'center', gap: 25 }}>
-						<div style={{ backgroundColor: 'rgba(124, 10, 2, 0.1)', padding: 15, borderRadius: 20 }}>
-							<Mail size={40} color="var(--maroon)" strokeWidth={2} />
+					<div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
+						<div style={{ backgroundColor: 'rgba(124, 10, 2, 0.1)', padding: 12, borderRadius: 15 }}>
+							<Mail size={32} color="var(--maroon)" strokeWidth={2} />
 						</div>
-						<b style={{ fontSize: 32, color: 'var(--text-dark)', fontWeight: 700 }}>ubakriepress@bakrie.ac.id</b>
+						<b style={{ fontSize: 26, color: 'var(--text-dark)', fontWeight: 700 }}>ubakriepress@bakrie.ac.id</b>
+					</div>
+					<div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
+						<div style={{ backgroundColor: 'rgba(225, 48, 108, 0.1)', padding: 12, borderRadius: 15 }}>
+							<Instagram size={32} color="#E1306C" strokeWidth={2} />
+						</div>
+						<b style={{ fontSize: 26, color: 'var(--text-dark)', fontWeight: 700 }}>@press.ubakrie</b>
+					</div>
+					<div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
+						<div style={{ backgroundColor: 'rgba(255, 0, 0, 0.1)', padding: 12, borderRadius: 15 }}>
+							<Youtube size={32} color="#FF0000" strokeWidth={2} />
+						</div>
+						<b style={{ fontSize: 26, color: 'var(--text-dark)', fontWeight: 700 }}>Universitas Bakrie Press</b>
 					</div>
 				</div>
 
