@@ -142,38 +142,39 @@ export const Scene21: React.FC = () => {
 				<div style={{ 
 					flex: 1.3,
 					backgroundColor: 'var(--maroon)',
-					padding: '40px 50px',
+					padding: '45px 50px',
 					borderRadius: 30,
 					boxShadow: '0 40px 80px rgba(124, 10, 2, 0.25)',
 					display: 'flex',
 					flexDirection: 'column',
-					justifyContent: 'center',
-					gap: 20,
+					justifyContent: 'space-between',
 					transform: `translateY(${(1 - card2) * 100}px)`,
 					opacity: card2,
 					willChange: 'transform, opacity'
 				}}>
-					<h2 style={{ fontSize: 38, fontWeight: 800, margin: 0, color: 'var(--white)' }}>Alamat Kami</h2>
-					
-					<div style={{ display: 'flex', alignItems: 'center', gap: 35 }}>
+					{/* Header Row: Title & Icon */}
+					<div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 30 }}>
+						<h2 style={{ fontSize: 42, fontWeight: 800, margin: 0, color: 'var(--white)' }}>Alamat Kami</h2>
 						<div style={{ 
 							backgroundColor: 'rgba(255,255,255,0.1)', 
-							padding: 25, 
-							borderRadius: 25,
-							minWidth: 80,
+							padding: 18, 
+							borderRadius: 22,
 							display: 'flex',
 							justifyContent: 'center',
 							alignItems: 'center'
 						}}>
 							<MapPin size={45} color="var(--gold)" strokeWidth={1.5} />
 						</div>
-						
-						<div style={{ color: 'var(--white)', display: 'flex', flexDirection: 'column' }}>
-							<b style={{ color: 'var(--gold)', fontSize: 22, fontWeight: 700, textTransform: 'uppercase', letterSpacing: 1.5, marginBottom: 8 }}>Kantor Pusat</b>
-							<span style={{ fontSize: 24, lineHeight: 1.5, fontWeight: 300, opacity: 0.9 }}>
-								Komplek Rasuna Epicentrum Jl. HR. Rasuna Said, Setiabudi, Kuningan, Jakarta 12920
-							</span>
-						</div>
+					</div>
+					
+					{/* Content Row: Subtitle & Address */}
+					<div style={{ color: 'var(--white)', display: 'flex', flexDirection: 'column' }}>
+						<b style={{ color: 'var(--gold)', fontSize: 24, fontWeight: 700, textTransform: 'uppercase', letterSpacing: 1.5, marginBottom: 12 }}>Kantor Pusat</b>
+						<span style={{ fontSize: 26, lineHeight: 1.6, fontWeight: 300, opacity: 0.9 }}>
+							Komplek Rasuna Epicentrum<br/>
+							Jl. HR. Rasuna Said, Setiabudi,<br/>
+							Kuningan, Jakarta 12920
+						</span>
 					</div>
 				</div>
 			</div>
