@@ -163,9 +163,12 @@ export const Scene21: React.FC = () => {
 					}}>
 						<MapPin size={55} color="var(--gold)" strokeWidth={1.5} />
 					</div>
-					<div style={{ fontSize: 28, color: 'var(--white)', lineHeight: 1.5, fontWeight: 300 }}>
-						<b style={{ color: 'var(--gold)', display: 'block', fontSize: 32, marginBottom: 8, fontWeight: 700 }}>Kantor Pusat</b>
-						Komplek Rasuna Epicentrum Jl. HR. Rasuna Said, Setiabudi, Kuningan, Jakarta 12920
+					<div style={{ color: 'var(--white)', display: 'flex', flexDirection: 'column' }}>
+						<h2 style={{ fontSize: 40, fontWeight: 800, margin: 0, color: 'var(--white)' }}>Alamat Kami</h2>
+						<b style={{ color: 'var(--gold)', fontSize: 22, fontWeight: 700, textTransform: 'uppercase', letterSpacing: 1.5, marginTop: 15, marginBottom: 5 }}>Kantor Pusat</b>
+						<span style={{ fontSize: 26, lineHeight: 1.5, fontWeight: 300, opacity: 0.9 }}>
+							Komplek Rasuna Epicentrum Jl. HR. Rasuna Said, Setiabudi, Kuningan, Jakarta 12920
+						</span>
 					</div>
 				</div>
 			</div>
