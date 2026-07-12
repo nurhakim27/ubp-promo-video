@@ -147,13 +147,13 @@ export const Scene21: React.FC = () => {
 					boxShadow: '0 40px 80px rgba(124, 10, 2, 0.25)',
 					display: 'flex',
 					flexDirection: 'column',
-					justifyContent: 'space-between',
+					justifyContent: 'center',
 					transform: `translateY(${(1 - card2) * 100}px)`,
 					opacity: card2,
 					willChange: 'transform, opacity'
 				}}>
 					{/* Header Row: Title & Icon */}
-					<div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 30 }}>
+					<div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 20 }}>
 						<h2 style={{ fontSize: 42, fontWeight: 800, margin: 0, color: 'var(--white)' }}>Alamat Kami</h2>
 						<div style={{ 
 							backgroundColor: 'rgba(255,255,255,0.1)', 
@@ -167,18 +167,18 @@ export const Scene21: React.FC = () => {
 						</div>
 					</div>
 					
-					{/* Content Row: Hours, Divider & Address */}
+					{/* Content Row: Divider, Address, Hours */}
 					<div style={{ color: 'var(--white)', display: 'flex', flexDirection: 'column' }}>
-						<div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 15 }}>
-							<Clock size={24} color="var(--gold)" strokeWidth={2} />
-							<span style={{ fontSize: 22, fontWeight: 600, letterSpacing: 0.5, opacity: 0.95 }}>Senin - Jumat (08:00 - 17:00)</span>
-						</div>
 						<div style={{ width: 60, height: 5, backgroundColor: 'var(--gold)', borderRadius: 3, marginBottom: 15 }} />
-						<span style={{ fontSize: 26, lineHeight: 1.6, fontWeight: 300, opacity: 0.9 }}>
+						<span style={{ fontSize: 26, lineHeight: 1.6, fontWeight: 300, opacity: 0.9, marginBottom: 25 }}>
 							Komplek Rasuna Epicentrum<br/>
 							Jl. HR. Rasuna Said, Setiabudi,<br/>
 							Kuningan, Jakarta 12920
 						</span>
+						<div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+							<Clock size={24} color="var(--gold)" strokeWidth={2} />
+							<span style={{ fontSize: 22, fontWeight: 600, letterSpacing: 0.5, opacity: 0.95 }}>Senin - Jumat (08:00 - 17:00)</span>
+						</div>
 					</div>
 				</div>
 			</div>
