@@ -167,9 +167,9 @@ export const Scene21: React.FC = () => {
 						</div>
 					</div>
 					
-					{/* Content Row: Subtitle & Address */}
+					{/* Content Row: Divider & Address */}
 					<div style={{ color: 'var(--white)', display: 'flex', flexDirection: 'column' }}>
-						<b style={{ color: 'var(--gold)', fontSize: 24, fontWeight: 700, textTransform: 'uppercase', letterSpacing: 1.5, marginBottom: 12 }}>Kantor Pusat</b>
+						<div style={{ width: 60, height: 5, backgroundColor: 'var(--gold)', borderRadius: 3, marginBottom: 20 }} />
 						<span style={{ fontSize: 26, lineHeight: 1.6, fontWeight: 300, opacity: 0.9 }}>
 							Komplek Rasuna Epicentrum<br/>
 							Jl. HR. Rasuna Said, Setiabudi,<br/>
