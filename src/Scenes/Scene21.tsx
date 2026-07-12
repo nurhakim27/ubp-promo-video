@@ -1,5 +1,5 @@
 import { AbsoluteFill, Img, staticFile, useCurrentFrame, spring, useVideoConfig } from 'remotion';
-import { Phone, Mail, MapPin, Quote } from 'lucide-react';
+import { Phone, Mail, MapPin, Quote, Clock } from 'lucide-react';
 
 const InstagramIcon = ({ size, color, strokeWidth }: { size: number, color: string, strokeWidth: number }) => (
   <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round">
@@ -167,9 +167,13 @@ export const Scene21: React.FC = () => {
 						</div>
 					</div>
 					
-					{/* Content Row: Divider & Address */}
+					{/* Content Row: Hours, Divider & Address */}
 					<div style={{ color: 'var(--white)', display: 'flex', flexDirection: 'column' }}>
-						<div style={{ width: 60, height: 5, backgroundColor: 'var(--gold)', borderRadius: 3, marginBottom: 20 }} />
+						<div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 15 }}>
+							<Clock size={24} color="var(--gold)" strokeWidth={2} />
+							<span style={{ fontSize: 22, fontWeight: 600, letterSpacing: 0.5, opacity: 0.95 }}>Senin - Jumat (08:00 - 17:00)</span>
+						</div>
+						<div style={{ width: 60, height: 5, backgroundColor: 'var(--gold)', borderRadius: 3, marginBottom: 15 }} />
 						<span style={{ fontSize: 26, lineHeight: 1.6, fontWeight: 300, opacity: 0.9 }}>
 							Komplek Rasuna Epicentrum<br/>
 							Jl. HR. Rasuna Said, Setiabudi,<br/>
