@@ -22,9 +22,9 @@ export const UBPPromo: React.FC = () => {
 	const frame = useCurrentFrame();
 	
 	// Total durasi video = frame 1575 + durasi 150 = 1725 frame (57.5 detik di 30fps).
-	// Kita buat Audio Fade-Out yang dramatis selama 2 detik terakhir (60 frame).
-	// Dari frame 1665 hingga 1725, volume akan perlahan turun dari 0.8 ke 0.
-	const audioVolume = interpolate(frame, [1665, 1725], [0.8, 0], {
+	// Kita buat Audio Fade-Out yang dramatis selama 5 detik terakhir (150 frame).
+	// Dari frame 1575 hingga 1725, volume akan perlahan turun dari 0.3 ke 0.
+	const audioVolume = interpolate(frame, [1575, 1725], [0.3, 0], {
 		extrapolateLeft: 'clamp',
 		extrapolateRight: 'clamp',
 	});

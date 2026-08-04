@@ -15,8 +15,8 @@ export const Scene13: React.FC = () => {
 
 	return (
 		<AbsoluteFill style={{ 
-			// Premium Dark Mode Background
-			background: 'radial-gradient(circle at center, #2a0800, #0a0200)',
+			// Premium Dark Mode Background (Updated to match Scene 9)
+			background: 'radial-gradient(circle at center, #7a0a02 0%, #3a0000 100%)',
 			justifyContent: 'center',
 			alignItems: 'center',
 			color: 'var(--white)',
